@@ -1,4 +1,3 @@
-# What is a task
 For the Workspace Mechanic, a task is a unit of work the mechanic performs during a scan. Tasks contain a description of the behavior they analyze, and can both evaluate the environment for compliance as well as repair the environment to bring it into compliance.
 
 # On the outside
